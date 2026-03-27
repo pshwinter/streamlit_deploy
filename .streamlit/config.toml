@@ -1,0 +1,7 @@
+# Streamlit Community Cloud에서도 동작합니다. 로컬 실행 시 선택 사항.
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false

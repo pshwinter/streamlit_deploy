@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+streamlit_secrets.toml
+# 실제 키만 제외 (config.toml·secrets.toml.example 은 커밋 가능)
+.streamlit/secrets.toml
+anime_poster_cache.json
